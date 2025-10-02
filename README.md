@@ -14,10 +14,10 @@ Développement de modèles supervisés et non supervisés (régression, classifi
 Traitement d'images et de textes : Vision Transformers, architectures CNN classiques, et Transformers NLP pour l'analyse de langage.
 
 - ⚙️ Mise en production & Scalabilité
-Déploiement d'API avec FastAPI, pipelines Big Data avec PySpark, tracking MLflow, CI/CD et dashboards interactifs pour faciliter l'exploitation méti
+Déploiement d'API avec FastAPI, pipelines Big Data avec PySpark, tracking MLflow, CI/CD et dashboards interactifs pour faciliter l'exploitation métier
 
 
-## 🚀 Projets clés
+## 🧑‍💻 Projets clés
 
 - [📊 **Dashboard Prediction du risque de défaut de paiement**](https://github.com/sabriatl/Dashboard-Prediction-du-risque-de-defaut-de-paiement)
   
